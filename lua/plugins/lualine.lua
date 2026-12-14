@@ -21,12 +21,12 @@ return {
       lualine_a = {
         {
           "filename",
-          path = 1,
+          path = 4,
         },
       },
       lualine_c = {},
       lualine_x = { "fileformat", "filetype" },
-      lualine_y = {},
+      lualine_y = { "location" },
       lualine_z = {
         {
           function()
